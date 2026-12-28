@@ -1,0 +1,7 @@
+namespace: FHU-RoboMaster
+modules:
+  # Keep the IDs required by existing XRobot manifests so each driver resolves once.
+  - id: QDU-Robomaster/Motor
+    repo: https://github.com/FHU-RoboMaster/Motor.git
+  - id: QDU-Robomaster/RMMotor
+    repo: https://github.com/FHU-RoboMaster/RMMotor.git
