@@ -10,3 +10,7 @@ modules:
   - https://github.com/FHU-RoboMaster/RMMotorAncient.git
   - https://github.com/FHU-RoboMaster/SynergeticGimbal.git
   - https://github.com/FHU-RoboMaster/VanguardDMMotor.git
+  - https://github.com/FHU-RoboMaster/CMD.git
+  - https://github.com/FHU-RoboMaster/DR16.git
+  - https://github.com/FHU-RoboMaster/EventBinder.git
+  - https://github.com/FHU-RoboMaster/Referee.git
