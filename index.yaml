@@ -14,3 +14,4 @@ modules:
   - https://github.com/FHU-RoboMaster/DR16.git
   - https://github.com/FHU-RoboMaster/EventBinder.git
   - https://github.com/FHU-RoboMaster/Referee.git
+  - https://github.com/FHU-RoboMaster/HostData.git
